@@ -1,7 +1,7 @@
 import os
 import pathlib
 
-currentyear = 2025
+currentyear = 2026
 dry_run = False
 path = pathlib.Path(__file__)
 print(path, type(path))
