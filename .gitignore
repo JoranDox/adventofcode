@@ -5,3 +5,6 @@ Naamloos.ipynb
 .ipynb*
 input
 claude
+hello-futhark/portable
+hello-futhark/day01
+hello-futhark/day01.c
